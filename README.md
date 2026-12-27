@@ -10,11 +10,14 @@ simulados de una zona (**Centro de Temuco**).
 
 ## ▶️ Cómo correrlo
 
-1. Terminal en: `C:\Users\pdani\Documents\EstacionaApp\app\backend`
-2. Comando: `node src/server.js`
-3. Navegador: **http://localhost:4000**
+Desde la raíz del repositorio:
 
-Para detener: `Ctrl + C`. (Tip en Claude Code: `! cd C:\Users\pdani\Documents\EstacionaApp\app\backend && node src/server.js`)
+```bash
+cd app/backend
+node src/server.js
+```
+
+Abre **http://localhost:4000** en el navegador. Para detener el servidor, pulsa `Ctrl + C` en la terminal.
 
 ## 🧪 Qué probar (las 12 funciones de la v1)
 
