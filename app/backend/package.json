@@ -3,9 +3,14 @@
   "version": "0.1.0",
   "description": "Estaciona — app para encontrar estacionamiento (prototipo)",
   "type": "module",
-  "engines": { "node": ">=22.5.0" },
-  "scripts": { "start": "node src/server.js", "test": "node --test test/*.test.js" },
-  "author": "Abel Espinoza (77pablo)",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "author": "basscyber",
   "license": "UNLICENSED",
   "dependencies": {
     "pg": "^8.13.1",
