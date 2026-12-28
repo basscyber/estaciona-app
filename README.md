@@ -1,5 +1,10 @@
 # Estaciona 🅿️ (prototipo)
 
+> **Qué hace:** Prototipo para explorar estacionamientos con mapa, filtros y estimación de costos en el centro de Temuco.
+> **Arranque rápido:** `cd app/backend` → `node src/server.js` (Node.js; sin instalación de dependencias).
+> **Qué demuestra:** Interfaz geográfica y lógica de disponibilidad simulada; no ofrece cupos reales en vivo.
+
+
 App para **encontrar estacionamiento** de forma simple: dónde hay, cuánto cobran,
 si es gratis, y te lleva hasta allá. Prototipo navegable con mapa real y datos
 simulados de una zona (**Centro de Temuco**).
